@@ -16,7 +16,7 @@ export type CalendarView = "day" | "3days" | "week";
 export type CalendarProps = {
   view: CalendarView;
   lessons: Lesson[];
-  startDate: string;
+  startDate: Date;
   schedule: ScheduleSlot[];
   onSlotSelect: (slot: { startTime: Date; endTime: Date }) => void;
 };

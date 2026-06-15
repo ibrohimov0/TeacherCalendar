@@ -4,7 +4,7 @@ export type ScheduleSlot = {
 };
 
 export type Lesson = {
-  id: string;
+  id: number;
   duration: number;
   startTime: string;
   endTime: string;
